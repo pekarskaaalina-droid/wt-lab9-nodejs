@@ -1,0 +1,11 @@
+{
+  "name": "wt9-nodejs-app",
+  "version": "1.0.0",
+  "description": "Laboratory work WT-9: Node.js HTTP Server",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Alina Pekarskaya",
+  "license": "ISC"
+}
